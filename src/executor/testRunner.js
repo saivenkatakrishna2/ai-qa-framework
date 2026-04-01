@@ -1,7 +1,7 @@
 const { chromium } = require("playwright");
 
 async function runTestCases(testCases) {
-  const browser = await chromium.launch({ headless: false }); // headless: false so you can WATCH it run
+  const browser = await chromium.launch({ headless: true }); // headless: false so you can WATCH it run
   const results = [];
 
   console.log(`🚀 Running ${testCases.length} test cases in browser...\n`);
